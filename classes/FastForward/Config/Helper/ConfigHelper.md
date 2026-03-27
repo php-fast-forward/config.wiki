@@ -72,10 +72,8 @@ public static flatten(array $config, string $rootKey = ''): \Traversable<string,
 
 This method SHALL recursively iterate through the nested array structure
 and convert it into a flat representation where keys reflect the nested path.
-
-For example:
-Input: ['database' => ['host' => 'localhost']]
-Output: ['database.host' => 'localhost']
+A value like ['database' => ['host' => 'localhost']] SHALL be transformed into
+['database.host' => 'localhost'].
 
 * This method is **static**.
 **Parameters:**
