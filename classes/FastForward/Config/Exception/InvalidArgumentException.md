@@ -49,3 +49,66 @@ public static forUnreadableDirectory(string $directory): self
 the exception indicating an invalid or unreadable directory
 
 ***
+
+### forUnreadableFile
+
+Thrown when a given file does not exist or is not readable.
+
+```php
+public static forUnreadableFile(string $file): self
+```
+
+* This method is **static**.
+**Parameters:**
+
+| Parameter | Type       | Description                  |
+|-----------|------------|------------------------------|
+| `$file`   | **string** | the path to the invalid file |
+
+**Return Value:**
+
+the exception indicating an invalid or unreadable file
+
+***
+
+### forUnwritableFile
+
+Thrown when a configuration file is not writable.
+
+```php
+public static forUnwritableFile(string $file): self
+```
+
+* This method is **static**.
+**Parameters:**
+
+| Parameter | Type       | Description                     |
+|-----------|------------|---------------------------------|
+| `$file`   | **string** | the path to the unwritable file |
+
+**Return Value:**
+
+the exception indicating an unwritable file
+
+***
+
+### forInvalidConfigFile
+
+Thrown when a configuration file does not return an array.
+
+```php
+public static forInvalidConfigFile(string $file): self
+```
+
+* This method is **static**.
+**Parameters:**
+
+| Parameter | Type       | Description                        |
+|-----------|------------|------------------------------------|
+| `$file`   | **string** | the path to the configuration file |
+
+**Return Value:**
+
+the exception indicating an invalid configuration file
+
+***

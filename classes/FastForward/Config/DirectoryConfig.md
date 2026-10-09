@@ -8,9 +8,9 @@ It MAY cache the aggregated result if a cached config file path is provided.
 ***
 
 * Full name: `\FastForward\Config\DirectoryConfig`
-* Parent class: [`\FastForward\Config\LamiasConfigAggregatorConfig`](./LamiasConfigAggregatorConfig)
+* Parent class: [`\FastForward\Config\LaminasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LaminasConfigAggregatorConfig)
 * This class implements:
-  [`\FastForward\Config\ConfigInterface`](./ConfigInterface)
+  [`\FastForward\Config\ConfigInterface`](https://github.com/php-fast-forward/config/wiki/ConfigInterface)
 
 ## Constants
 
@@ -42,7 +42,7 @@ If a cache file is provided, it SHALL be used to store the aggregated configurat
 **Throws:**
 
 if the directory is not valid or not readable
-- [`InvalidArgumentException`](./Exception/InvalidArgumentException)
+- [`InvalidArgumentException`](https://github.com/php-fast-forward/config/wiki/InvalidArgumentException)
 
 ***
 

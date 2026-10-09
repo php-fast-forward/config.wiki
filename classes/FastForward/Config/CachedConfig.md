@@ -10,7 +10,7 @@ It SHALL lazily initialize and retrieve cached configuration data upon invocatio
 * Full name: `\FastForward\Config\CachedConfig`
 * This class is marked as **final** and can't be subclassed
 * This class implements:
-  [`\FastForward\Config\ConfigInterface`](./ConfigInterface)
+  [`\FastForward\Config\ConfigInterface`](https://github.com/php-fast-forward/config/wiki/ConfigInterface)
 * This class is a **Final class**
 
 ## Methods

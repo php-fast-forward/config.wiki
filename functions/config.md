@@ -7,7 +7,7 @@ directories, and Laminas configuration providers into a single configuration ins
 ***
 
 * Full name: `config`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

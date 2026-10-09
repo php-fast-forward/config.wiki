@@ -6,7 +6,7 @@ This function SHALL wrap the configuration in a caching layer using PSR-16 Cache
 ***
 
 * Full name: `configCache`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

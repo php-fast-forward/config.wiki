@@ -7,7 +7,7 @@ This class SHALL match both top-level and nested PHP files using a recursive glo
 ***
 
 * Full name: `\FastForward\Config\RecursiveDirectoryConfig`
-* Parent class: [`\FastForward\Config\DirectoryConfig`](./DirectoryConfig)
+* Parent class: [`\FastForward\Config\DirectoryConfig`](https://github.com/php-fast-forward/config/wiki/DirectoryConfig)
 * This class is marked as **final** and can't be subclassed
 * This class is a **Final class**
 
@@ -158,6 +158,6 @@ If a cache file is provided, it SHALL be used to store the aggregated configurat
 **Throws:**
 
 if the directory is not valid or not readable
-- [`InvalidArgumentException`](./Exception/InvalidArgumentException)
+- [`InvalidArgumentException`](https://github.com/php-fast-forward/config/wiki/InvalidArgumentException)
 
 ***

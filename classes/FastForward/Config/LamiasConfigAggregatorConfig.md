@@ -1,37 +1,13 @@
 
 Class LamiasConfigAggregatorConfig.
 
-Integrates Laminas\ConfigAggregator for collecting configuration data from multiple providers.
-This class MUST support optional caching of the merged configuration using a defined file path.
-It SHALL return an ArrayConfig with the aggregated data upon invocation.
-
 ***
 
 * Full name: `\FastForward\Config\LamiasConfigAggregatorConfig`
-* This class implements:
-  [`\FastForward\Config\ConfigInterface`](./ConfigInterface)
+* Parent class: [`\FastForward\Config\LaminasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LaminasConfigAggregatorConfig)
+* **Warning:** this class is **deprecated**. This means that this class will likely be removed in a future version.
 
-## Methods
-
-### __construct
-
-Constructs the configuration aggregator.
-
-```php
-public __construct(iterable $providers, string|null $cachedConfigFile = null): mixed
-```
-
-This constructor SHALL accept a set of configuration providers and an optional cache file path.
-Providers MUST be iterable and yield valid configuration arrays.
-
-**Parameters:**
-
-| Parameter           | Type             | Description                                 |
-|---------------------|------------------|---------------------------------------------|
-| `$providers`        | **iterable**     | the configuration providers for aggregation |
-| `$cachedConfigFile` | **string\|null** | the optional path to a cached config file   |
-
-***
+## Inherited methods
 
 ### __invoke
 
@@ -47,23 +23,6 @@ Otherwise, all providers SHALL be executed to merge configurations.
 **Return Value:**
 
 the resulting configuration object as an ArrayConfig instance
-
-***
-
-## Inherited methods
-
-### __invoke
-
-Implementing class MUST define the __invoke() method to return a ConfigInterface instance.
-
-```php
-public __invoke(): \FastForward\Config\ConfigInterface
-```
-
-* This method is **abstract**.
-**Return Value:**
-
-the actual configuration instance
 
 ***
 
@@ -166,5 +125,25 @@ public getIterator(): \Traversable
 **Return Value:**
 
 an iterator over the configuration
+
+***
+
+### __construct
+
+Constructs the configuration aggregator.
+
+```php
+public __construct(iterable $providers, string|null $cachedConfigFile = null): mixed
+```
+
+This constructor SHALL accept a set of configuration providers and an optional cache file path.
+Providers MUST be iterable and yield valid configuration arrays.
+
+**Parameters:**
+
+| Parameter           | Type             | Description                                 |
+|---------------------|------------------|---------------------------------------------|
+| `$providers`        | **iterable**     | the configuration providers for aggregation |
+| `$cachedConfigFile` | **string\|null** | the optional path to a cached config file   |
 
 ***

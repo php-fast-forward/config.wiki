@@ -11,7 +11,7 @@ It SHALL lazily load and resolve configuration data only when invoked.
 * Full name: `\FastForward\Config\AggregateConfig`
 * This class is marked as **final** and can't be subclassed
 * This class implements:
-  [`\FastForward\Config\ConfigInterface`](./ConfigInterface)
+  [`\FastForward\Config\ConfigInterface`](https://github.com/php-fast-forward/config/wiki/ConfigInterface)
 * This class is a **Final class**
 
 ## Methods
@@ -42,8 +42,9 @@ Invokes the configuration aggregator.
 public __invoke(): \FastForward\Config\ConfigInterface
 ```
 
-This method SHALL initialize a new ArrayConfig instance and populate it
-with the values from each provided configuration source.
+This method SHALL merge normalized configuration sources and return an ArrayConfig. Sequential lists SHALL be
+concatenated in source order, retaining duplicates. Maps SHALL merge recursively,
+and later scalar values SHALL replace earlier values.
 It MUST return a fully merged configuration in the form of a ConfigInterface implementation.
 
 **Return Value:**

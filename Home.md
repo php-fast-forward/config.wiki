@@ -7,35 +7,38 @@ This is an automatically generated documentation for **Fast Forward Config utili
 
 #### Classes
 
-| Class                                                                                       | Description                         |
-|---------------------------------------------------------------------------------------------|-------------------------------------|
-| [`AggregateConfig`](./classes/FastForward/Config/AggregateConfig)                           | Class AggregateConfig.              |
-| [`ArrayConfig`](./classes/FastForward/Config/ArrayConfig)                                   | Class ArrayConfig.                  |
-| [`CachedConfig`](./classes/FastForward/Config/CachedConfig)                                 | Class CachedConfig.                 |
-| [`DirectoryConfig`](./classes/FastForward/Config/DirectoryConfig)                           | Class DirectoryConfig.              |
-| [`LamiasConfigAggregatorConfig`](./classes/FastForward/Config/LamiasConfigAggregatorConfig) | Class LamiasConfigAggregatorConfig. |
-| [`RecursiveDirectoryConfig`](./classes/FastForward/Config/RecursiveDirectoryConfig)         | Class RecursiveDirectoryConfig.     |
+| Class                                                                                         | Description                          |
+|-----------------------------------------------------------------------------------------------|--------------------------------------|
+| [`AggregateConfig`](https://github.com/php-fast-forward/config/wiki/AggregateConfig)                             | Class AggregateConfig.               |
+| [`ArrayConfig`](https://github.com/php-fast-forward/config/wiki/ArrayConfig)                                     | Class ArrayConfig.                   |
+| [`CachedConfig`](https://github.com/php-fast-forward/config/wiki/CachedConfig)                                   | Class CachedConfig.                  |
+| [`DirectoryConfig`](https://github.com/php-fast-forward/config/wiki/DirectoryConfig)                             | Class DirectoryConfig.               |
+| [`LamiasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LamiasConfigAggregatorConfig)   | Class LamiasConfigAggregatorConfig.  |
+| [`LaminasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LaminasConfigAggregatorConfig) | Class LaminasConfigAggregatorConfig. |
+| [`PhpFileConfig`](https://github.com/php-fast-forward/config/wiki/PhpFileConfig)                                 | Class PhpFileConfig.                 |
+| [`RecursiveDirectoryConfig`](https://github.com/php-fast-forward/config/wiki/RecursiveDirectoryConfig)           | Class RecursiveDirectoryConfig.      |
 
 #### Traits
 
 | Trait                                                                     | Description                |
 |---------------------------------------------------------------------------|----------------------------|
-| [`LazyLoadConfigTrait`](./classes/FastForward/Config/LazyLoadConfigTrait) | Trait LazyLoadConfigTrait. |
+| [`LazyLoadConfigTrait`](https://github.com/php-fast-forward/config/wiki/LazyLoadConfigTrait) | Trait LazyLoadConfigTrait. |
 
 #### Interfaces
 
 | Interface                                                         | Description                |
 |-------------------------------------------------------------------|----------------------------|
-| [`ConfigInterface`](./classes/FastForward/Config/ConfigInterface) | Interface ConfigInterface. |
+| [`ConfigInterface`](https://github.com/php-fast-forward/config/wiki/ConfigInterface) | Interface ConfigInterface. |
 
 #### Functions
 
 | Function                                         | Description                                                                   |
 |--------------------------------------------------|-------------------------------------------------------------------------------|
-| [`config()`](./functions/config)                 | Creates a unified configuration object from various sources.                  |
-| [`configCache()`](./functions/configCache)       | Creates a cached configuration object from various sources.                   |
-| [`configDir()`](./functions/configDir)           | Creates a directory-based configuration provider.                             |
-| [`configProvider()`](./functions/configProvider) | Creates a configuration from a list of Laminas-style configuration providers. |
+| [`config()`](https://github.com/php-fast-forward/config/wiki/config)                 | Creates a unified configuration object from various sources.                  |
+| [`configCache()`](https://github.com/php-fast-forward/config/wiki/configCache)       | Creates a cached configuration object from various sources.                   |
+| [`configDir()`](https://github.com/php-fast-forward/config/wiki/configDir)           | Creates a directory-based configuration provider.                             |
+| [`configProvider()`](https://github.com/php-fast-forward/config/wiki/configProvider) | Creates a configuration from a list of Laminas-style configuration providers. |
+| [`configFile()`](https://github.com/php-fast-forward/config/wiki/configFile)         | Creates a PHP file configuration provider.                                    |
 
 ### \FastForward\Config\Container
 
@@ -43,7 +46,7 @@ This is an automatically generated documentation for **Fast Forward Config utili
 
 | Class                                                                       | Description            |
 |-----------------------------------------------------------------------------|------------------------|
-| [`ConfigContainer`](./classes/FastForward/Config/Container/ConfigContainer) | Class ConfigContainer. |
+| [`ConfigContainer`](https://github.com/php-fast-forward/config/wiki/ConfigContainer) | Class ConfigContainer. |
 
 ### \FastForward\Config\Exception
 
@@ -51,8 +54,8 @@ This is an automatically generated documentation for **Fast Forward Config utili
 
 | Class                                                                                             | Description                       |
 |---------------------------------------------------------------------------------------------------|-----------------------------------|
-| [`ContainerNotFoundException`](./classes/FastForward/Config/Exception/ContainerNotFoundException) | Class ContainerNotFoundException. |
-| [`InvalidArgumentException`](./classes/FastForward/Config/Exception/InvalidArgumentException)     | Class InvalidArgumentException.   |
+| [`ContainerNotFoundException`](https://github.com/php-fast-forward/config/wiki/ContainerNotFoundException) | Class ContainerNotFoundException. |
+| [`InvalidArgumentException`](https://github.com/php-fast-forward/config/wiki/InvalidArgumentException)     | Class InvalidArgumentException.   |
 
 ### \FastForward\Config\Helper
 
@@ -60,4 +63,6 @@ This is an automatically generated documentation for **Fast Forward Config utili
 
 | Class                                                              | Description         |
 |--------------------------------------------------------------------|---------------------|
-| [`ConfigHelper`](./classes/FastForward/Config/Helper/ConfigHelper) | Class ConfigHelper. |
+| [`ConfigHelper`](https://github.com/php-fast-forward/config/wiki/ConfigHelper) | Class ConfigHelper. |
+
+Source: [repository commit](https://github.com/php-fast-forward/config/commit/83df73e792927825b867a8768b6812c31dcb0c65).

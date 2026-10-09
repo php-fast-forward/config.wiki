@@ -6,7 +6,7 @@ Each provider MUST be invokable and return an array or configuration structure.
 ***
 
 * Full name: `configProvider`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

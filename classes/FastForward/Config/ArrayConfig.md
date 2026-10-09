@@ -10,7 +10,7 @@ It MUST support nested keys and provide export, iteration, and dynamic update ca
 * Full name: `\FastForward\Config\ArrayConfig`
 * This class is marked as **final** and can't be subclassed
 * This class implements:
-  [`\FastForward\Config\ConfigInterface`](./ConfigInterface)
+  [`\FastForward\Config\ConfigInterface`](https://github.com/php-fast-forward/config/wiki/ConfigInterface)
 * This class is a **Final class**
 
 ## Methods
@@ -98,7 +98,7 @@ or another ConfigInterface instance, it SHALL be normalized before insertion.
 **Throws:**
 
 if the key is not a string when a value is provided
-- [`InvalidArgumentException`](./Exception/InvalidArgumentException)
+- [`InvalidArgumentException`](https://github.com/php-fast-forward/config/wiki/InvalidArgumentException)
 
 ***
 

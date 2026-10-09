@@ -7,7 +7,7 @@ Configuration files MUST follow the PHP file format.
 ***
 
 * Full name: `configDir`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

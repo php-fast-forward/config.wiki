@@ -96,6 +96,6 @@ the value associated with the identifier
 **Throws:**
 
 if the identifier cannot be resolved
-- [`ContainerNotFoundException`](../Exception/ContainerNotFoundException)
+- [`ContainerNotFoundException`](https://github.com/php-fast-forward/config/wiki/ContainerNotFoundException)
 
 ***
