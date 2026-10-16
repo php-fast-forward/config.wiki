@@ -13,7 +13,6 @@ This is an automatically generated documentation for **Fast Forward Config utili
 | [`ArrayConfig`](https://github.com/php-fast-forward/config/wiki/ArrayConfig)                                     | Class ArrayConfig.                   |
 | [`CachedConfig`](https://github.com/php-fast-forward/config/wiki/CachedConfig)                                   | Class CachedConfig.                  |
 | [`DirectoryConfig`](https://github.com/php-fast-forward/config/wiki/DirectoryConfig)                             | Class DirectoryConfig.               |
-| [`LamiasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LamiasConfigAggregatorConfig)   | Class LamiasConfigAggregatorConfig.  |
 | [`LaminasConfigAggregatorConfig`](https://github.com/php-fast-forward/config/wiki/LaminasConfigAggregatorConfig) | Class LaminasConfigAggregatorConfig. |
 | [`PhpFileConfig`](https://github.com/php-fast-forward/config/wiki/PhpFileConfig)                                 | Class PhpFileConfig.                 |
 | [`RecursiveDirectoryConfig`](https://github.com/php-fast-forward/config/wiki/RecursiveDirectoryConfig)           | Class RecursiveDirectoryConfig.      |
@@ -65,4 +64,4 @@ This is an automatically generated documentation for **Fast Forward Config utili
 |--------------------------------------------------------------------|---------------------|
 | [`ConfigHelper`](https://github.com/php-fast-forward/config/wiki/ConfigHelper) | Class ConfigHelper. |
 
-Source: [repository commit](https://github.com/php-fast-forward/config/commit/3282f877808a23382cd41f4ed30946fcc10ec515).
+Source: [repository commit](https://github.com/php-fast-forward/config/commit/53d13e9a7776421e804ba1538c4b4621cc1f4a9c).
