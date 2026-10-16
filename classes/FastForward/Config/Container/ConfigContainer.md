@@ -54,7 +54,7 @@ public has(string $id): bool
 
 This method SHALL return true if:
 - The identifier matches known internal bindings (alias, interface, or class).
-- The identifier is prefixed with 'config' and corresponds to an existing key in the configuration.
+- The identifier is prefixed with 'config.' and corresponds to an existing key in the configuration.
 
 **Parameters:**
 
