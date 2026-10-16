@@ -30,7 +30,8 @@ public __construct(string $directory, string|null $cachedConfigFile = null): mix
 
 This constructor SHALL validate the specified directory, and initialize
 the Laminas config aggregator with a PHP file provider using the defined pattern.
-If a cache file is provided, it SHALL be used to store the aggregated configuration.
+An existing cache file SHALL be reused when provided.
+Generating a cache file additionally requires a truthy config_cache_enabled entry.
 
 **Parameters:**
 
@@ -175,6 +176,7 @@ public __construct(iterable $providers, string|null $cachedConfigFile = null): m
 
 This constructor SHALL accept a set of configuration providers and an optional cache file path.
 Providers MUST be iterable and yield valid configuration arrays.
+Generating a cache file additionally requires a truthy config_cache_enabled entry in merged provider output.
 
 **Parameters:**
 

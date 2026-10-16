@@ -23,6 +23,7 @@ public __construct(iterable $providers, string|null $cachedConfigFile = null): m
 
 This constructor SHALL accept a set of configuration providers and an optional cache file path.
 Providers MUST be iterable and yield valid configuration arrays.
+Generating a cache file additionally requires a truthy config_cache_enabled entry in merged provider output.
 
 **Parameters:**
 
