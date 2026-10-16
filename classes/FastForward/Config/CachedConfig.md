@@ -2,7 +2,7 @@
 Class CachedConfig.
 
 Provides a cached implementation of a configuration source.
-This class MUST cache the configuration output of the decorated ConfigInterface instance.
+This class SHALL attempt to cache the configuration output of the decorated ConfigInterface instance.
 It SHALL lazily initialize and retrieve cached configuration data upon invocation.
 
 ***
@@ -28,12 +28,12 @@ to be cached. It MUST defer reading and writing the configuration until invoked.
 
 **Parameters:**
 
-| Parameter        | Type                                    | Description                                                  |
-|------------------|-----------------------------------------|--------------------------------------------------------------|
-| `$cache`         | **\Psr\SimpleCache\CacheInterface**     | the cache implementation used for storing configuration data |
-| `$defaultConfig` | **\FastForward\Config\ConfigInterface** | the configuration source to be cached                        |
-| `$persistent`    | **bool**                                | whether the cache should be persistent or not                |
-| `$cacheKey`      | **string\|null**                        | the cache key to use for storing the configuration data      |
+| Parameter        | Type                                    | Description                                                                            |
+|------------------|-----------------------------------------|----------------------------------------------------------------------------------------|
+| `$cache`         | **\Psr\SimpleCache\CacheInterface**     | the cache implementation used for storing configuration data                           |
+| `$defaultConfig` | **\FastForward\Config\ConfigInterface** | the configuration source to be cached                                                  |
+| `$persistent`    | **bool**                                | whether the cache should be persistent or not                                          |
+| `$cacheKey`      | **string\|null**                        | a shared cache key, or null for an isolated key whose entries expire after 300 seconds |
 
 ***
 
@@ -45,7 +45,8 @@ Invokes the configuration and returns the cached configuration data.
 public __invoke(): \FastForward\Config\ConfigInterface
 ```
 
-If the configuration has not yet been cached, it MUST be stored in the cache upon first invocation.
+A usable cache entry MUST be returned without resolving the source. A miss or unusable entry
+SHALL resolve the source and attempt to cache it. A failed initial write MUST NOT discard source data.
 This method MUST return a ConfigInterface implementation containing the cached configuration data.
 
 **Return Value:**
@@ -80,28 +81,33 @@ This method MUST update the cached configuration data in the cache if the persis
 
 if the key is invalid
 - [`InvalidArgumentException`](../../Psr/SimpleCache/InvalidArgumentException)
+if a persistent write fails; the local change is retained
+- [`RuntimeException`](../../RuntimeException)
 
 ***
 
 ### remove
 
-Retrieves a configuration value by key.
+Removes a configuration value by key.
 
 ```php
-public remove(string $key): mixed
+public remove(mixed $key): void
 ```
 
-This method MUST return the cached value if it exists, or the default value if not found.
+This method MUST update the backend when persistent mode is enabled.
 
 **Parameters:**
 
-| Parameter | Type       | Description                       |
-|-----------|------------|-----------------------------------|
-| `$key`    | **string** | the configuration key to retrieve |
+| Parameter | Type      | Description                     |
+|-----------|-----------|---------------------------------|
+| `$key`    | **mixed** | the configuration key to remove |
 
-**Return Value:**
+**Throws:**
 
-the configuration value or the default value
+if the cache key is invalid
+- [`InvalidArgumentException`](../../Psr/SimpleCache/InvalidArgumentException)
+if a persistent write fails; the local change is retained
+- [`RuntimeException`](../../RuntimeException)
 
 ***
 
