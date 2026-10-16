@@ -64,4 +64,4 @@ This is an automatically generated documentation for **Fast Forward Config utili
 |--------------------------------------------------------------------|---------------------|
 | [`ConfigHelper`](https://github.com/php-fast-forward/config/wiki/ConfigHelper) | Class ConfigHelper. |
 
-Source: [repository commit](https://github.com/php-fast-forward/config/commit/ce2b0a383e3ecddf9b48d7c06383a96a8c4ecbd7).
+Source: [repository commit](https://github.com/php-fast-forward/config/commit/7175783b1fba16cf5448c476e3663d5babb02946).

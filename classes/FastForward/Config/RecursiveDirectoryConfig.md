@@ -2,7 +2,7 @@
 Class RecursiveDirectoryConfig.
 
 Extends DirectoryConfig to support recursive loading of configuration files from a root directory.
-This class SHALL match both top-level and nested PHP files using a recursive glob pattern.
+This class SHALL match PHP files at every depth using the parent directory traversal.
 
 ***
 
@@ -13,9 +13,10 @@ This class SHALL match both top-level and nested PHP files using a recursive glo
 
 ## Constants
 
-| Constant  | Visibility | Type   | Value          |
-|-----------|------------|--------|----------------|
-| `PATTERN` | protected  | string | '{*,**/*}.php' |
+| Constant    | Visibility | Type   | Value   |
+|-------------|------------|--------|---------|
+| `PATTERN`   | protected  | string | '*.php' |
+| `RECURSIVE` | protected  | bool   | true    |
 
 ## Inherited methods
 
@@ -145,7 +146,7 @@ public __construct(string $directory, string|null $cachedConfigFile = null): mix
 ```
 
 This constructor SHALL validate the specified directory, and initialize
-the Laminas config aggregator with a PHP file provider using the defined pattern.
+the Laminas config aggregator with a lazy file provider using the defined pattern.
 An existing cache file SHALL be reused when provided.
 Generating a cache file additionally requires a truthy config_cache_enabled entry.
 

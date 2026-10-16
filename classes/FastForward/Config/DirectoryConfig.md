@@ -2,7 +2,7 @@
 Class DirectoryConfig.
 
 Loads and aggregates configuration from a specified directory containing PHP files.
-This class MUST validate the target directory and use the Laminas PhpFileProvider to collect configurations.
+This class MUST validate the target directory and match file names using Laminas glob semantics.
 It MAY cache the aggregated result if a cached config file path is provided.
 
 ***
@@ -14,9 +14,10 @@ It MAY cache the aggregated result if a cached config file path is provided.
 
 ## Constants
 
-| Constant  | Visibility | Type   | Value      |
-|-----------|------------|--------|------------|
-| `PATTERN` | protected  | string | '{,*}.php' |
+| Constant    | Visibility | Type   | Value      |
+|-------------|------------|--------|------------|
+| `PATTERN`   | protected  | string | '{,*}.php' |
+| `RECURSIVE` | protected  | bool   | false      |
 
 ## Methods
 
@@ -29,7 +30,7 @@ public __construct(string $directory, string|null $cachedConfigFile = null): mix
 ```
 
 This constructor SHALL validate the specified directory, and initialize
-the Laminas config aggregator with a PHP file provider using the defined pattern.
+the Laminas config aggregator with a lazy file provider using the defined pattern.
 An existing cache file SHALL be reused when provided.
 Generating a cache file additionally requires a truthy config_cache_enabled entry.
 
