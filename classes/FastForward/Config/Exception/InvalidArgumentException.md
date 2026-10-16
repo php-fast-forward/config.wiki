@@ -14,6 +14,21 @@ to configuration components.
 
 ## Methods
 
+### forEmptyPath
+
+Thrown when a configuration lookup path is empty.
+
+```php
+public static forEmptyPath(): self
+```
+
+* This method is **static**.
+**Return Value:**
+
+the exception indicating the path cannot be empty
+
+***
+
 ### forNonStringKeyWithValue
 
 Thrown when the key is not a string but a value is provided.

@@ -2,7 +2,7 @@
 Class ArrayConfig.
 
 Provides a configuration management system with dot notation access.
-This class SHALL encapsulate configuration data using the DotAccessData library.
+This class SHALL encapsulate configuration data using native PHP arrays.
 It MUST support nested keys and provide export, iteration, and dynamic update capabilities.
 
 ***
@@ -62,7 +62,7 @@ public get(string $key, mixed $default = null): mixed|self
 ```
 
 If the value is a nested associative array, a new instance of ArrayConfig SHALL be returned.
-If the key is not found and no default is provided, a MissingPathException SHOULD be thrown.
+If the key is missing or its value is null, the default SHALL be returned.
 
 **Parameters:**
 
